@@ -92,6 +92,7 @@ Welcome to the ultimate curated directory of **B2B contact and company intellige
 | **[LeadIQ](https://leadiq.com/)** ⚡ | LeadIQ | ~$100M–$250M Valuation / ~$35M Annual Revenue | **$15/user/month** (Essential plan, billed annually) | **Free forever plan**: 50 credits/month for 1 user seat | **Sales prospecting & LinkedIn capture** — Automated lead enrichment, contact capture directly into Salesforce/HubSpot. |
 | **[UpLead](https://www.uplead.com/)** 📊 | UpLead | Private / ~$15M Annual Revenue | **$74/month** (Essentials plan, billed annually) | **7-day free trial**: 5 download/verification credits included | **Guaranteed 95% accuracy B2B contacts** — Real-time email verification, firmographic filters, and technographic data. |
 | **[Kaspr](https://www.kaspr.io/)** 🇪🇺 | Kaspr (Cognism Group) | Acquired by Cognism / ~$4.5M Annual Revenue | **€45/user/month** (Starter plan, billed annually) | **Free forever plan**: 15 B2B email credits, 5 phone credits, 5 direct email credits/month | **European contact prospecting tool** — LinkedIn Chrome extension for finding verified mobile numbers and corporate emails. |
+| **[Leadsets](https://www.leadsets.ai/)** | Leadsets | Undisclosed (private) | **$29/month** | **Free plan**: 1,000 enrichments plus 100 search records, no card | **B2B Data for AI Agents** — People and company search, enrichment and work-email verification over a remote MCP server and REST API. |
 
 
 
